@@ -70,6 +70,9 @@ importers:
       prettier:
         specifier: 3.9.6
         version: 3.9.6
+      vitest:
+        specifier: 4.1.11
+        version: 4.1.11(@types/node@26.2.0)(vite@8.2.2(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
 
   packages/semi-core:
     devDependencies:

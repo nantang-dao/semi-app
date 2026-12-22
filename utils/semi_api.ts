@@ -666,3 +666,25 @@ export async function getContacts(id: string): Promise<GetContactsResponse> {
   });
   return handleRequest<GetContactsResponse>(response);
 }
+
+// 链下乡建稻米余额代理（semi-backend GET /rice/balance）
+export interface RiceWalletResponse extends BaseResponse {
+  enabled: boolean;
+  linked: boolean;
+  balance?: number;
+  frozen?: number;
+}
+
+export async function getRiceWallet(): Promise<RiceWalletResponse> {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(`${requireSemiRestBaseUrl()}/rice/balance`, {
+      signal: controller.signal,
+      headers: getAuthHeaders(),
+    });
+    return await handleRequest<RiceWalletResponse>(response);
+  } finally {
+    clearTimeout(timeout);
+  }
+}
