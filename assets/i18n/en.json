@@ -5,6 +5,8 @@
   "Includes fees paid to bundler and paymaster. This is an approximate value, subject to the final gas usage after transaction completion.": "Includes fees paid to bundler and paymaster. This is an approximate value, subject to the final gas usage after transaction completion.",
   "Receive": "Receive",
   "Send": "Send",
+  "Rice": "Rice",
+  "Frozen": "Frozen",
   "Activities": "Activities",
   "Get Data Failed": "Get Data Failed",
   "Please try again later": "Please try again later",

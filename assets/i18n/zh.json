@@ -5,6 +5,8 @@
   "Includes fees paid to bundler and paymaster. This is an approximate value, subject to the final gas usage after transaction completion.": "包含支付给bundler和paymaster的费用。是一个大概值，以交易完成后最终的gas使用情况为准。",
   "Receive": "接收",
   "Send": "发送",
+  "Rice": "稻米",
+  "Frozen": "冻结",
   "Activities": "活动",
   "Get Data Failed": "获取数据失败",
   "Please try again later": "请稍后再试",

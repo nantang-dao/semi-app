@@ -15,7 +15,7 @@
     "generate": "nuxt generate",
     "postinstall": "nuxt prepare",
     "preview": "nuxt preview",
-    "test": "pnpm --filter semi-core test"
+    "test": "vitest run && pnpm --filter semi-core test"
   },
   "dependencies": {
     "@instantdb/admin": "1.0.66",
@@ -38,7 +38,8 @@
   "devDependencies": {
     "@iconify-json/ci": "^1.2.2",
     "@types/js-cookie": "^3.0.6",
-    "prettier": "3.9.6"
+    "prettier": "3.9.6",
+    "vitest": "4.1.11"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
